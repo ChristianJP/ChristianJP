@@ -1,63 +1,24 @@
-Christian James Pollitt
-PhD Researcher | Bayesian Modeling | Signal Intelligence | Generative Systems
+![Christian James Pollitt](github_banner.png)
 
-Set the world right; Do what's best - as above, so below.
+PhD candidate, University of Liverpool (submitting November 2027). Bayesian and state-space methods for time-series classification.
 
-Founder @ Dreamwrapped, MI.AI
+## Research
+- Bayesian classification of trajectories with Ornstein-Uhlenbeck SDE models and Metropolis-within-Gibbs MCMC (EUSIPCO 2026)
+- Prediction-Based Encoding: classifying behaviour from the innovations (prediction errors) of a bank of mismatched Kalman filters
+- Benchmarking interpretable probabilistic models against deep sequence models (Mamba)
+- Explainability for time-series classifiers: ablations, confound tests, generalisation under distribution shift
 
-🧠 Profile
+## Now
+- Implementing sequential Monte Carlo from first principles, building towards twisted SMC to estimate the probability of rare language model outputs
 
-      Machine learning researcher focused on probabilistic modeling, adaptive inference, and signal classification. 
-      My work sits at the intersection of Bayesian simulation, generative systems, and sensor fusion, applied to real-world trajectory and signal data. 
-      Exploring Generative Modelling, AI and belief propagation. 
-      Building tools for perception.
+## Background
+BSc Human-Computer Interaction, University of Manchester (computer science and neuroscience; dissertation on decoding motor imagery from EEG)
 
+## Stack
+Python, PyTorch, NumPy, scikit-learn, MATLAB, TypeScript
 
-🔍 Research
+## Ventures
+Founder, [DreamWrapped](https://dreamwrapped.com) · Co-founder, Manifest.Map (a goal-planning assistant grounded in behaviour-science research)
 
-            Trajectory simulation & classification (OU models, 6DOF)
-            
-            Bayesian inference (SMC, RJMCMC, adaptive MCMC)
-            
-            Signal processing (EEG)
-            
-            Simulations and Automatic tagging
-            
-            Probabilistic pipelines for noisy, high-dimensional data
-
-🔬 Recent Projects
-
-      Novel Algorithm Design
-      Variational Inference and Generative Modelling.
-      
-      OU Behavior Engine
-      Classification and Outlier Detection using Parameter Inference.
-      
-      Image Segmentation and Automatic Labelling
-      Based on methods to automatically label large data.
-      
-      EEG Signal Decoding (Legacy)
-      Preprocessing, segmentation, and classification of EEG for biometric and neurocognitive research.
-
-🛠 Tech Stack
-                                                                  Languages: Python, MATLAB, LaTeX
-                                                                  Libraries: NumPy, PyTorch, SciPy, pandas, seaborn, scikit-learn
-                                                                  Inference: MCMC, SMC, RJMCMC, Kalman, OU, GP
-                                                                  Domains: AIS/radar sensor fusion, time series, EEG, simulation, Bioinformatics, Neuroscience, Systems Biology
-                                                                  Tools: Git, Docker, Jupyter, VS Code
-
-🎓 Academic History
-PhD, Machine Learning & Signal Modeling
-University of Liverpool, 2021–2025
-University of Manchester, Bsc Computer Science & Neuroscience (HCI)
-
-Researching adaptive Bayesian models for behavioral inference across fused maritime and aerial sensors.
-Emphasis on generative modeling, stochastic simulation, and sequential inference.
-
-📫 Contact
-📧 christianjamespollitt@gmail.com
-
-🧠 GitHub: @ChristianJP
-
-🇬🇧 UK-based. Open to research & technical collaborations internationally.
-
+## Contact
+[LinkedIn](https://www.linkedin.com/in/christian-james-pollitt) · UK-based, open to research collaborations
